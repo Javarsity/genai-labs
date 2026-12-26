@@ -29,6 +29,18 @@ You will need Java 21 and [Ollama](https://ollama.com/download) installed. Downl
 ollama pull llama3.2:latest
 ```
 
+List the models available locally:
+
+```bash
+ollama ls
+```
+
+Run the model:
+
+```bash
+ollama run llama3.2
+```
+
 Make sure the Ollama service is running. Ollama normally starts its service automatically; if it is not running, start it in a separate terminal:
 
 ```bash
